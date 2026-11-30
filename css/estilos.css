@@ -350,7 +350,7 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     content: '';
     position: absolute;
     inset: 0;
-    background: var(--color-principal);
+    background: color-mix(in srgb, var(--color-principal) 20%, transparent);
     clip-path: circle(0% at 50% 50%);
     transition: clip-path var(--duracion-media) cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -372,6 +372,31 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     color: var(--color-principal);
     border-bottom: 1px solid transparent;
     transition: border-color var(--duracion-corta);
+}
+
+/* Logo vertical centrado dentro de la tarjeta 16:9 sin recortarse */
+.tarjeta-imagen img.img-logo-vertical {
+    width: auto;
+    height: auto;
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    transition: transform var(--duracion-media) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tarjeta-enlace:hover .tarjeta-imagen img.img-logo-vertical,
+.tarjeta-enlace:focus-visible .tarjeta-imagen img.img-logo-vertical {
+    transform: scale(1.05);
+}
+
+/* Tamaño controlado para el logo vertical en la vista de caso de estudio */
+.caso-imagen img.img-logo-vertical {
+    display: block;
+    margin: 0 auto;
+    max-height: 440px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .tarjeta-enlace:hover .tarjeta-ver { border-bottom-color: var(--color-principal); }
