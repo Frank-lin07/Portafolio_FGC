@@ -415,3 +415,53 @@ function palpitarRetrato() {
     }
 
 palpitarRetrato();
+
+function animarPie() {
+    const pie = document.querySelector('.pie');
+    const gota = document.getElementById('pieGota');
+    const anillos = document.querySelectorAll('.pie-ondas span');
+    if (!pie || !gota || reducido || !('IntersectionObserver' in window)) return;
+
+    anime.set(anillos, { opacity: 0, scale: 0.2 });
+
+    const observador = new IntersectionObserver(function (entradas) {
+        if (!entradas[0].isIntersecting) return;
+        observador.disconnect();
+
+        const destino = pie.offsetHeight / 2 - 10;
+
+        anime.timeline({ loop: true })
+        .add({
+            targets: gota,
+            opacity: [0, 1],
+            translateY: [-20, destino],
+            scale: [1, 1],
+            duration: 900,
+            easing: 'easeInQuad'
+        })
+        .add({
+            targets: gota,
+            scale: [1, 0],
+            opacity: 0,
+            duration: 180,
+            easing: 'linear'
+        })
+        .add({
+            targets: anillos,
+            scale: [0.2, 1],
+            opacity: [
+            { value: 0, duration: 0 },
+            { value: 0.9, duration: 200, easing: 'linear' },
+            { value: 0, duration: 2400, easing: 'easeOutQuad' }
+            ],
+            delay: anime.stagger(260),
+            duration: 2600,
+            easing: 'easeOutQuart'
+        }, '-=100')
+        .add({ targets: gota, opacity: 0, duration: 1200 });
+    }, { threshold: 0.3 });
+
+    observador.observe(pie);
+    }
+
+animarPie();

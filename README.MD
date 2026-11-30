@@ -6,7 +6,7 @@ Realizador Audiovisual. Momento Evaluativo 2 de Aplicaciones móviles y web
 (UCC), Ruta B: desarrollo a medida. **Versión 2**, rehecha tras la revisión del
 docente con una identidad más propia.
 
-- **Sitio publicado:** https://franklin-grisales-castrillon.netlify.app
+- **Sitio publicado:** https://franklin-gc.netlify.app/
 - **Prototipo y Design System (Figma):** https://www.figma.com/design/Tx8rmeRJXL15LL96Dg6vW5/Portafolio_FGC?node-id=0-1&t=Gbws3d3WxrYF8r6U-1
 - **Repositorio:** https://github.com/Frank-lin07/Portafolio_FGC
 
