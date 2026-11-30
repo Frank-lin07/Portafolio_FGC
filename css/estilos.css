@@ -272,6 +272,26 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     color: var(--color-texto);
 }
 
+/* Botón secundario */
+.boton-secundario {
+    display: inline-block;
+    margin-top: var(--espacio-32);
+    background: transparent;
+    color: var(--color-principal);
+    font-family: var(--fuente-titulos);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 15px var(--espacio-32);
+    border: 1px solid var(--color-principal);
+    border-radius: var(--radio-completo);
+    transition: background-color var(--duracion-corta), color var(--duracion-corta);
+}
+
+.boton-secundario:hover { background: var(--color-principal); color: var(--color-fondo); }
+
 /* Retrato dentro de un círculo con ondas */
 .retrato {
     position: relative;
