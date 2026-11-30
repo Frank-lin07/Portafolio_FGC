@@ -272,6 +272,9 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     color: var(--color-texto);
 }
 
+.manifiesto,
+.presentacion { overflow-x: clip; }
+
 /* Botón secundario */
 .boton-secundario {
     display: inline-block;

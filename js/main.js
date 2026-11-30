@@ -382,3 +382,36 @@ function activarFormulario() {
     }
 
 activarFormulario();
+
+// Ondas del retrato: palpitan lento, expandiéndose y encogiéndose
+function palpitarRetrato() {
+    if (reducido) return;
+
+    document.querySelectorAll('.retrato').forEach(function (retrato) {
+        const interna = retrato.querySelector('.retrato-onda-1');
+        const externa = retrato.querySelector('.retrato-onda-2');
+
+        anime({
+        targets: interna,
+        scale: [1, 1.12],
+        opacity: [1, 0.5],
+        direction: 'alternate',
+        loop: true,
+        duration: 3200,
+        easing: 'easeInOutSine'
+        });
+
+        anime({
+        targets: externa,
+        scale: [1, 1.2],
+        opacity: [0.8, 0.25],
+        direction: 'alternate',
+        loop: true,
+        delay: 600,
+        duration: 3200,
+        easing: 'easeInOutSine'
+        });
+    });
+    }
+
+palpitarRetrato();
