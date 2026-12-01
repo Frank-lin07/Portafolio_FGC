@@ -337,6 +337,47 @@ function activarFormulario() {
     ];
 
     const exito = document.getElementById('exito');
+    const fallo = document.getElementById('fallo');
+    const boton = form.querySelector('button[type="submit"]');
+
+    function enviar() {
+        const datos = new URLSearchParams(new FormData(form)).toString();
+        const textoOriginal = boton ? boton.textContent : 'Enviar mensaje';
+
+        if (boton) {
+            boton.disabled = true;
+            boton.textContent = 'Enviando...';
+        }
+
+        fetch(form.getAttribute('action') || window.location.pathname || '/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: datos
+        })
+        .then(function (respuesta) {
+            if (!respuesta.ok) {
+                throw new Error('Error ' + respuesta.status);
+            }
+            form.reset();
+            if (fallo) { fallo.hidden = true; }
+            if (exito) {
+                exito.hidden = false;
+                if (!reducido) {
+                    anime({ targets: exito, opacity: [0, 1], translateY: [20, 0], duration: 700, easing: 'easeOutCubic' });
+                }
+            }
+        })
+        .catch(function () {
+            if (exito) { exito.hidden = true; }
+            if (fallo) { fallo.hidden = false; }
+        })
+        .finally(function () {
+            if (boton) {
+                boton.disabled = false;
+                boton.textContent = textoOriginal;
+            }
+        });
+    }
 
     form.addEventListener('submit', function (e) {
         e.preventDefault();
@@ -344,42 +385,39 @@ function activarFormulario() {
         let primerError = null;
 
         reglas.forEach(function (regla) {
-        const campo = document.getElementById(regla.id);
-        const contenedor = campo.parentElement;
-        const error = document.getElementById('error-' + regla.id);
+            const campo = document.getElementById(regla.id);
+            const contenedor = campo.parentElement;
+            const error = document.getElementById('error-' + regla.id);
 
-        if (regla.valido(campo.value)) {
-            contenedor.classList.remove('con-error');
-            error.textContent = '';
-        } else {
-            contenedor.classList.add('con-error');
-            error.textContent = regla.texto;
-            todoValido = false;
-            if (!primerError) { primerError = campo; }
-        }
+            if (regla.valido(campo.value)) {
+                contenedor.classList.remove('con-error');
+                error.textContent = '';
+            } else {
+                contenedor.classList.add('con-error');
+                error.textContent = regla.texto;
+                todoValido = false;
+                if (!primerError) { primerError = campo; }
+            }
         });
 
         if (todoValido) {
-        form.reset();
-        exito.hidden = false;
-        if (!reducido) {
-            anime({ targets: exito, opacity: [0, 1], translateY: [20, 0], duration: 700, easing: 'easeOutCubic' });
-        }
+            enviar();
         } else {
-        exito.hidden = true;
-        primerError.focus();
+            if (exito) { exito.hidden = true; }
+            if (fallo) { fallo.hidden = true; }
+            primerError.focus();
         }
     });
 
     reglas.forEach(function (regla) {
         document.getElementById(regla.id).addEventListener('input', function () {
-        if (regla.valido(this.value)) {
-            this.parentElement.classList.remove('con-error');
-            document.getElementById('error-' + regla.id).textContent = '';
-        }
+            if (regla.valido(this.value)) {
+                this.parentElement.classList.remove('con-error');
+                document.getElementById('error-' + regla.id).textContent = '';
+            }
         });
     });
-    }
+}
 
 activarFormulario();
 
