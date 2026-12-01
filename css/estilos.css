@@ -779,3 +779,14 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
 /* Texto de párrafos con ancho cómodo de lectura */
 .presentacion p,
 .manifiesto-texto { max-width: 60ch; }
+
+.onda-clic {
+    position: fixed;
+    width: 320px;
+    height: 320px;
+    margin: -160px 0 0 -160px;
+    border: 1px solid;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 2000;
+}

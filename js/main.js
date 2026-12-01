@@ -465,3 +465,42 @@ function animarPie() {
     }
 
 animarPie();
+
+function activarOndasClic() {
+    if (reducido) return;
+
+    const MAX_ONDAS = 6;   // límite de ondas a la vez
+    let activas = 0;
+
+    document.addEventListener('pointerdown', function (e) {
+        if (activas >= MAX_ONDAS) return;
+        activas++;
+
+        const oscuro = document.body.classList.contains('menu-abierto');
+        const color = oscuro ? 'rgba(253, 250, 231, 0.7)' : 'rgba(89, 88, 128, 0.6)';
+
+        [0, 160, 320].forEach(function (retraso) {
+        const onda = document.createElement('span');
+        onda.className = 'onda-clic';
+        onda.style.left = e.clientX + 'px';
+        onda.style.top = e.clientY + 'px';
+        onda.style.borderColor = color;
+        document.body.appendChild(onda);
+
+        anime({
+            targets: onda,
+            scale: [0.1, 1],
+            opacity: [1.0, 0],
+            delay: retraso,
+            duration: 2500,
+            easing: 'easeOutQuart',
+            complete: function () {
+            onda.remove();
+            if (retraso === 160) { activas--; }
+            }
+        });
+        });
+    });
+    }
+
+activarOndasClic();
