@@ -790,3 +790,21 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     pointer-events: none;
     z-index: 2000;
 }
+
+.trampa { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+
+.mensaje-fallo {
+    margin-top: var(--espacio-24);
+    padding: var(--espacio-16) var(--espacio-24);
+    background: var(--color-error);
+    color: var(--color-fondo);
+}
+
+.mensaje-fallo strong {
+    display: block;
+    font-family: var(--fuente-titulos);
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: var(--espacio-4);
+}

@@ -141,7 +141,12 @@
                     </div>
 
                     <div class="col-lg-7">
-                        <form id="formContacto" class="revelar" novalidate>
+                        <form id="formContacto" name="contacto" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" class="revelar" novalidate>
+                            <input type="hidden" name="form-name" value="contacto">
+                            <p class="trampa" aria-hidden="true">
+                                <label>No llenar este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+                            </p>
+
                             <div class="campo">
                                 <label for="nombre">Nombre</label>
                                 <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name">
@@ -164,6 +169,11 @@
                             <div class="mensaje-exito" id="exito" role="status" hidden>
                                 <strong>Mensaje enviado</strong>
                                 <span>Gracias por escribir. Franklin responderá pronto.</span>
+                            </div>
+
+                            <div class="mensaje-fallo" id="fallo" role="alert" hidden>
+                                <strong>No se pudo enviar</strong>
+                                <span>Revisa tu conexión e inténtalo de nuevo, o escríbeme directamente al correo.</span>
                             </div>
                         </form>
                     </div>
