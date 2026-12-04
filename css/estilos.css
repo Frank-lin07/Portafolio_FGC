@@ -808,3 +808,6 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
     text-transform: uppercase;
     margin-bottom: var(--espacio-4);
 }
+
+.descarga { margin-top: var(--espacio-48); }
+.descarga-nota { margin-top: var(--espacio-16); max-width: 560px; font-size: 16px; }
