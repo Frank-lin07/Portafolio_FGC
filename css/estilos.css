@@ -85,6 +85,10 @@ a:focus-visible, button:focus-visible {
     color: var(--color-principal);
 }
 
+body.menu-abierto .gota { 
+    color: var(--color-fondo); 
+}
+
 .gota-forma {
     position: absolute;
     inset: 0;

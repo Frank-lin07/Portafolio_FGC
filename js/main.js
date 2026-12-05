@@ -543,10 +543,9 @@ function activarOndasClic() {
 
 activarOndasClic();
 
-// Ondas decorativas: anillos que se expanden sin parar, solo mientras se ven
 function activarOndasDeco() {
     document.querySelectorAll('.ondas-deco').forEach(function (grupo) {
-        const cantidad = parseInt(grupo.dataset.ondas || '4', 10);
+        const cantidad = parseInt(grupo.dataset.ondas || '5', 10);
         const duracion = parseInt(grupo.dataset.duracion || '8000', 10);
 
         for (let i = 0; i < cantidad; i++) {
@@ -569,7 +568,7 @@ function activarOndasDeco() {
         targets: anillos,
         scale: [0.1, 1],
         opacity: [
-            { value: 0.55, duration: duracion * 0.15, easing: 'linear' },
+            { value: 0.70, duration: duracion * 0.15, easing: 'linear' },
             { value: 0, duration: duracion * 0.85, easing: 'easeOutSine' }
         ],
         delay: anime.stagger(duracion / cantidad),
