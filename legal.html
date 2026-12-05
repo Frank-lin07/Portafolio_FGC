@@ -1,54 +1,407 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Información legal — Franklin Grisales Castrillón</title>
-    <link rel="stylesheet" href="css/estilos.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Información legal | Franklin Grisales Castrillón</title>
+
+    <meta name="description" content="Política de privacidad, términos de uso, seguridad y consentimiento del portafolio de Franklin Grisales Castrillón.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
-    
-    <body>
-        <header>
-            <nav aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="proyectos.html">Proyectos</a>
-            <a href="perfil.html">Perfil</a>
-            <a href="legal.html#privacidad">Privacidad</a>
-            <a href="legal.html#terminos">Términos</a>
-            <a href="legal.html#seguridad">Seguridad</a>
-            <a href="legal.html#consentimiento">Consentimiento</a>
-            </nav>
-        </header>
 
-    <main class="container">
-        <h1>Información legal y privacidad</h1>
+<body>
 
-        <section id="privacidad">
-            <h2>Política de privacidad</h2>
-            <p><strong>Quién la ofrece:</strong> Proyecto académico de Franklin Grisales Castrillón, estudiante de Diseño Crossmedia de la Universidad Cooperativa de Colombia.</p>
-            <p><strong>Qué datos se tratan:</strong> La información que envías voluntariamente por medios de contacto o formularios, y —en la app Spark Point— el usuario, correo, carpetas y moodboards que creas.</p>
-            <p><strong>Dónde y para qué se usan:</strong> En Spark Point los datos se almacenan localmente en tu dispositivo sin servidores propios; en la web se usan únicamente para mostrar el portafolio y atender consultas, alineado con la Ley 1581 de 2012 de protección de datos personales en Colombia.</p>
-            <p><strong>Eliminación:</strong> Puedes solicitar la eliminación de tus mensajes de contacto o borrar tu cuenta y datos locales directamente desde el Perfil de la app.</p>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+
+        <a href="index.html" class="logo-fgc" aria-label="Franklin Grisales Castrillón, inicio"></a>
+
+        <button class="gota" id="botonMenu"
+                aria-expanded="false"
+                aria-controls="menuInmersion"
+                aria-label="Abrir menú">
+
+            <svg class="gota-forma" viewBox="0 0 64 92" aria-hidden="true">
+                <path d="M32 2 C32 2 4 38 4 62 A28 28 0 0 0 60 62 C60 38 32 2 32 2 Z"/>
+            </svg>
+
+            <span class="gota-texto" id="gotaTexto">Menú</span>
+
+        </button>
+    </header>
+
+    <!-- MENÚ DE INMERSIÓN -->
+    <nav class="menu-inmersion" id="menuInmersion" aria-label="Navegación principal"aria-hidden="true">
+
+        <div class="menu-ondas" id="menuOndas" aria-hidden="true"></div>
+
+        <ul class="menu-lista">
+
+            <li><a href="index.html" class="menu-enlace"><span class="profundidad">00 M</span> — Inicio</a></li>
+            <li><a href="proyectos.html" class="menu-enlace"><span class="profundidad">02 M</span> — Proyectos</a></li>
+            <li><a href="perfil.html" class="menu-enlace"><span class="profundidad">04 M</span> — Sobre mí</a></li>
+            <li><a href="perfil.html#contacto" class="menu-enlace"><span class="profundidad">06 M</span> — Contacto</a></li>
+            <li><a href="legal.html" class="menu-enlace"><span class="profundidad">08 M</span> — Información legal</a></li>
+
+        </ul>
+
+        <div class="menu-pie">
+
+            <div class="menu-dato">
+                <span class="menu-etiqueta">Correo</span>
+                <a href="mailto:grisalescastrillonfranklin@gmail.com">
+                    grisalescastrillonfranklin@gmail.com
+                </a>
+            </div>
+
+            <div class="menu-dato menu-dato-derecha">
+                <span class="menu-etiqueta">Instagram</span>
+                <a href="https://www.instagram.com/frank.lin_07" target="_blank" rel="noopener">
+                    @frank.lin_07
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main id="contenido">
+
+        <section class="encabezado-pagina">
+
+            <div class="container">
+
+                <p class="etiqueta revelar">
+                    08 M — Información y transparencia
+                </p>
+
+                <h1 class="revelar">
+                    Información legal
+                </h1>
+
+                <p class="legal-introduccion revelar">
+                    Transparencia sobre el tratamiento de datos,
+                    las condiciones de uso y las medidas de seguridad
+                    de este portafolio y de la aplicación Spark Point.
+                </p>
+
+                <nav class="legal-indice revelar" aria-label="Índice legal">
+
+                    <a href="#privacidad">01 Privacidad</a>
+                    <a href="#terminos">02 Términos</a>
+                    <a href="#seguridad">03 Seguridad</a>
+                    <a href="#consentimiento">04 Consentimiento</a>
+
+                </nav>
+
+            </div>
+
         </section>
 
-        <section id="terminos">
-            <h2>Términos de uso</h2>
-            <p><strong>Uso académico y personal:</strong> Este sitio y la aplicación Spark Point se ofrecen con fines de portafolio y demostración académica.</p>
-            <p><strong>Contenido y sugerencias:</strong> Las paletas, palabras clave, tipografías y texturas generadas en Spark Point son sugerencias de partida y no garantizan exclusividad ni licencias comerciales automáticas.</p>
-            <p><strong>Responsabilidad:</strong> No se garantiza disponibilidad ininterrumpida ni respaldo en la nube para datos guardados localmente en el dispositivo.</p>
+        <section class="legal-seccion" id="privacidad">
+
+            <div class="container">
+
+                <p class="etiqueta revelar">01 — Protección de datos</p>
+
+                <h2 class="revelar">Política de privacidad</h2>
+
+                <p class="revelar">
+                    Este espacio corresponde a un proyecto académico
+                    desarrollado por Franklin Grisales Castrillón,
+                    estudiante de Diseño Crossmedia de la
+                    Universidad Cooperativa de Colombia.
+                </p>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Responsable del proyecto</h3>
+
+                    <p>
+                        Franklin Grisales Castrillón.
+                        Proyecto académico de portafolio y desarrollo
+                        de la aplicación Spark Point.
+                    </p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Información recopilada</h3>
+
+                    <p>
+                        En el sitio web se puede recibir la información
+                        que el visitante proporciona voluntariamente
+                        mediante los canales de contacto y formularios.
+                    </p>
+
+                    <p>
+                        En Spark Point se gestionan datos como el
+                        nombre de usuario, correo electrónico,
+                        carpetas y moodboards creados por el usuario.
+                    </p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Uso y almacenamiento de los datos</h3>
+
+                    <p>
+                        La información de Spark Point se almacena
+                        localmente en el dispositivo, sin utilizar
+                        servidores propios para guardar cuentas
+                        o moodboards.
+                    </p>
+
+                    <p>
+                        En el portafolio web, los datos de contacto
+                        se utilizan para atender consultas y
+                        comunicaciones relacionadas con los
+                        proyectos presentados.
+                    </p>
+
+                    <p>
+                        El tratamiento de datos personales se plantea
+                        conforme a la Ley 1581 de 2012 de Colombia.
+                    </p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Eliminación de información</h3>
+
+                    <p>
+                        Puedes solicitar la eliminación de los
+                        mensajes enviados mediante los canales
+                        de contacto.
+                    </p>
+
+                    <p>
+                        En Spark Point puedes eliminar tu cuenta
+                        y los datos locales desde el apartado
+                        Perfil de la aplicación.
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="seguridad">
-            <h2>Seguridad</h2>
-            <p><strong>Protección de credenciales:</strong> En Spark Point las contraseñas y códigos de recuperación se almacenan como hash SHA-256 y no en texto plano.</p>
-            <p><strong>Sin transmisión a servidores propios:</strong> La app no envía cuentas ni moodboards a servidores propios y no solicita permisos sensibles como cámara, ubicación, contactos o micrófono.</p>
-            <p><strong>Responsabilidad del usuario:</strong> Mantén bloqueado tu dispositivo, guarda tu código de recuperación en un lugar seguro y no compartas contraseñas ni claves privadas en el repositorio.</p>
+        <section class="legal-seccion" id="terminos">
+
+            <div class="container">
+
+                <p class="etiqueta revelar">02 — Condiciones de uso</p>
+
+                <h2 class="revelar">Términos de uso</h2>
+
+                <p class="revelar">
+                    El portafolio y la aplicación Spark Point
+                    se presentan con fines académicos,
+                    demostrativos y de presentación profesional.
+                </p>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Uso académico y personal</h3>
+
+                    <p>
+                        El contenido del sitio web y las funciones
+                        de Spark Point tienen como propósito
+                        mostrar procesos creativos, proyectos
+                        y herramientas de diseño.
+                    </p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Contenido y sugerencias</h3>
+
+                    <p>
+                        Las paletas de color, palabras clave,
+                        tipografías y texturas generadas en
+                        Spark Point son sugerencias de inspiración.
+                    </p>
+
+                    <p>Estos resultados no garantizan exclusividad, titularidad ni licencias comerciales automáticas sobre los recursos generados.</p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Disponibilidad y responsabilidad</h3>
+
+                    <p>No se garantiza la disponibilidad ininterrumpida del sitio web o de la aplicación.</p>
+
+                    <p> Los datos almacenados localmente en el dispositivo no cuentan con respaldo automático en la nube.</p>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="consentimiento">
-            <h2>Consentimiento</h2>
-            <p><strong>Autorización informada:</strong> Al utilizar los canales de contacto o registrarte en Spark Point (donde debes marcar la casilla obligatoria de aceptación), confirmas que leíste y aceptas la Política de privacidad, los Términos de uso y las medidas de seguridad aquí descritas.</p>
+        <section class="legal-seccion" id="seguridad">
+
+            <div class="container">
+
+                <p class="etiqueta revelar">03 — Protección y seguridad</p>
+
+                <h2 class="revelar">Seguridad</h2>
+
+                <p class="revelar"> Se contemplan medidas de protección para reducir los riesgos relacionados con el almacenamiento y uso de la información.
+                </p>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Protección de credenciales</h3>
+
+                    <p> La implementación de Spark Point contempla el almacenamiento de contraseñas y códigos de recuperación mediante procesos de hash, evitando guardarlos directamente como texto plano.</p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Almacenamiento local</h3>
+
+                    <p> La aplicación no transmite cuentas ni moodboards a servidores propios.
+                    </p>
+
+                    <p> Tampoco solicita permisos sensibles como cámara, ubicación, contactos o micrófono, según el alcance descrito para el proyecto. </p>
+
+                </div>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Responsabilidad del usuario</h3>
+
+                    <p>Se recomienda mantener protegido el dispositivo, conservar el código de recuperación en un lugar seguro y evitar compartir contraseñas o claves privadas en repositorios públicos.</p>
+
+                </div>
+
+            </div>
+
         </section>
+
+        <section class="legal-seccion" id="consentimiento">
+
+            <div class="container">
+
+                <p class="etiqueta revelar">04 — Autorización informada</p>
+
+                <h2 class="revelar">Consentimiento</h2>
+
+                <p class="revelar">
+                    El uso de los canales de contacto y de
+                    Spark Point implica conocer las condiciones
+                    establecidas para cada servicio.
+                </p>
+
+                <div class="legal-bloque revelar">
+
+                    <h3>Aceptación de las condiciones</h3>
+
+                    <p>
+                        Al utilizar los canales de contacto,
+                        el visitante conoce las condiciones
+                        de tratamiento de la información
+                        descritas en esta página.
+                    </p>
+
+                    <p>
+                        Al registrarse en Spark Point, el usuario
+                        debe marcar la casilla obligatoria
+                        de aceptación de la Política de privacidad,
+                        los Términos de uso y las medidas
+                        de seguridad descritas.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="llamado seccion-amplia">
+
+            <div class="container text-center">
+
+                <h2 class="revelar">
+                    La confianza también hace parte del diseño.
+                </h2>
+
+                <a href="perfil.html#contacto"class="boton-primario revelar">
+                    Contactar
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
+
+    <footer class="pie">
+
+        <div class="pie-ondas" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <div class="pie-gota" id="pieGota"></div>
+        </div>
+
+        <div class="container pie-contenido">
+
+            <div>
+                <p class="etiqueta etiqueta-clara">
+                    Diseñador Crossmedia y Realizador Audiovisual
+                </p>
+
+                <p class="pie-nombre">
+                    Franklin Grisales Castrillón
+                </p>
+
+                <p class="pie-lugar">
+                    Pereira, Colombia
+                </p>
+            </div>
+
+            <div class="pie-datos">
+
+                <a href="mailto:grisalescastrillonfranklin@gmail.com">
+                    grisalescastrillonfranklin@gmail.com
+                </a>
+
+                <a href="https://www.instagram.com/frank.lin_07" target="_blank" rel="noopener">
+                    Instagram @frank.lin_07
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <script src="js/main.js"></script>
+
 </body>
 </html>

@@ -852,3 +852,106 @@ body.menu-abierto .logo-fgc { background-color: var(--color-fondo); }
 .legal-indice a:hover {
     color: var(--color-texto);
 }
+
+
+/* =========================================
+   INFORMACIÓN LEGAL
+========================================= */
+
+.legal-introduccion {
+    max-width: 680px;
+    margin-top: var(--espacio-24);
+    font-size: 19px;
+    color: var(--color-texto);
+    line-height: 1.7;
+}
+
+.legal-indice {
+    padding-bottom: var(--espacio-16);
+}
+
+.legal-seccion {
+    padding: var(--espacio-96) 0;
+    border-bottom: 1px solid var(--color-neutro);
+    scroll-margin-top: 110px;
+}
+
+.legal-seccion h2 {
+    margin-bottom: var(--espacio-32);
+}
+
+.legal-seccion > .container > p:not(.etiqueta) {
+    max-width: 65ch;
+    margin-bottom: var(--espacio-32);
+}
+
+.legal-bloque {
+    max-width: 850px;
+    padding: var(--espacio-24) 0;
+    border-top: 1px solid var(--color-neutro);
+}
+
+.legal-bloque h3 {
+    font-size: clamp(20px, 2.5vw, 26px);
+    margin-bottom: var(--espacio-16);
+}
+
+.legal-bloque p {
+    max-width: 70ch;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: var(--espacio-16);
+}
+
+.legal-bloque p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+
+    .legal-seccion {
+        padding: var(--espacio-64) 0;
+    }
+
+    .legal-introduccion {
+        font-size: 17px;
+    }
+
+    .legal-indice {
+        gap: var(--espacio-16);
+    }
+
+    .legal-bloque {
+        padding: var(--espacio-24) 0;
+    }
+
+}
+
+/* CORRECCIÓN DEL MENÚ DE INMERSIÓN */
+
+/* Bloquear el desplazamiento de la página al abrir el menú */
+body.menu-abierto {
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* El menú debe ocupar toda la pantalla */
+.menu-inmersion {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* Ocultar visualmente la barra de desplazamiento del menú */
+.menu-inmersion {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.menu-inmersion::-webkit-scrollbar {
+    display: none;
+}
