@@ -106,7 +106,7 @@ Información legal.
 ## Spark Point (caso 06)
 
 App móvil para Android hecha con Flutter. La APK se descarga desde la página
-Proyectos. Repositorio de la app: PEGA_AQUI_EL_ENLACE_DE_SPARK_POINT
+Proyectos. Repositorio de la app: https://github.com/Frank-lin07/sparkpoint
 
 ## Cómo ejecutarlo
 
