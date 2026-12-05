@@ -988,3 +988,31 @@ body.menu-abierto {
 .encabezado-pagina > .container,
 .llamado > .container,
 .contacto-ondas > .container { position: relative; z-index: 1; }
+
+/* Reproductor de episodio (Spotify) */
+.episodio { margin-bottom: var(--espacio-32); }
+.episodio .etiqueta { margin-bottom: var(--espacio-16); }
+
+.episodio-spotify {
+    display: block;
+    width: 100%;
+    min-height: 152px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--color-texto);
+}
+
+.enlace-externo {
+    display: inline-block;
+    margin-top: var(--espacio-16);
+    font-family: var(--fuente-titulos);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color var(--duracion-corta);
+}
+
+.enlace-externo:hover { border-bottom-color: var(--color-principal); }
