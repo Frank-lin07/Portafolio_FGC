@@ -955,3 +955,32 @@ body.menu-abierto {
 .menu-inmersion::-webkit-scrollbar {
     display: none;
 }
+
+/* Ondas decorativas animadas (componente reutilizable) */
+.ondas-deco {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.anillo-deco {
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--color-principal);
+    border-radius: 50%;
+    opacity: 0;               
+    will-change: transform, opacity;
+}
+
+.ondas-esquina    { top: -240px;  right: -240px; width: 720px; height: 720px; }
+.ondas-izquierda  { bottom: -260px; left: -260px; width: 720px; height: 720px; }
+.ondas-centro     { left: 50%; top: 50%; width: 900px; height: 900px; margin: -450px 0 0 -450px; }
+
+/* Las secciones que las contienen recortan lo que sobra y dejan el texto encima */
+.encabezado-pagina,
+.llamado,
+.contacto-ondas { position: relative; overflow: hidden; }
+
+.encabezado-pagina > .container,
+.llamado > .container,
+.contacto-ondas > .container { position: relative; z-index: 1; }

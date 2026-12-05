@@ -542,3 +542,52 @@ function activarOndasClic() {
     }
 
 activarOndasClic();
+
+// Ondas decorativas: anillos que se expanden sin parar, solo mientras se ven
+function activarOndasDeco() {
+    document.querySelectorAll('.ondas-deco').forEach(function (grupo) {
+        const cantidad = parseInt(grupo.dataset.ondas || '4', 10);
+        const duracion = parseInt(grupo.dataset.duracion || '8000', 10);
+
+        for (let i = 0; i < cantidad; i++) {
+        const anillo = document.createElement('span');
+        anillo.className = 'anillo-deco';
+        grupo.appendChild(anillo);
+        }
+        const anillos = grupo.querySelectorAll('.anillo-deco');
+
+        // Movimiento reducido: anillos quietos y discretos
+        if (reducido) {
+        anime.set(anillos, {
+            scale: function (el, i) { return (i + 1) / cantidad; },
+            opacity: 0.18
+        });
+        return;
+        }
+
+        const animacion = anime({
+        targets: anillos,
+        scale: [0.1, 1],
+        opacity: [
+            { value: 0.55, duration: duracion * 0.15, easing: 'linear' },
+            { value: 0, duration: duracion * 0.85, easing: 'easeOutSine' }
+        ],
+        delay: anime.stagger(duracion / cantidad),
+        duration: duracion,
+        easing: 'easeOutSine',
+        loop: true,
+        autoplay: false
+        });
+
+        // Solo se anima cuando la sección está en pantalla (cuida el rendimiento)
+        if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entradas) {
+            if (entradas[0].isIntersecting) { animacion.play(); } else { animacion.pause(); }
+        }, { threshold: 0.05 }).observe(grupo.parentElement);
+        } else {
+        animacion.play();
+        }
+    });
+    }
+
+activarOndasDeco();
